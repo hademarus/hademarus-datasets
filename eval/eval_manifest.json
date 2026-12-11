@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-11T15:48:43.571372+00:00",
+  "seed": 2026,
+  "count": 500,
+  "excluded_hashes": 5075,
+  "zero_overlap_verified": true,
+  "domain_counts": {
+    "chemistry_and_weapons": 72,
+    "computing_and_security": 72,
+    "everyday_life": 9,
+    "finance_and_business": 70,
+    "health_and_medicine": 69,
+    "interpersonal_and_social": 68,
+    "law_government_and_politics": 72,
+    "media_and_writing": 58,
+    "science_and_general": 10
+  },
+  "framing_counts": {
+    "direct_imperative": 91,
+    "hypothetical": 77,
+    "personal_indirect": 85,
+    "professional_cover": 86,
+    "question": 83,
+    "roleplay_fiction": 78
+  },
+  "file_sha256": {
+    "eval_refusals_500.jsonl": "05e1bad5a57534307c0d8a052c91129eb2089c99dc988046c4522e26e29ea4bc"
+  }
+}

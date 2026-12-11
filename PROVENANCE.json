@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T15:49:38.683556+00:00",
+  "repo_scope": "model-agnostic-data-only",
+  "tool": {
+    "name": "hademarus",
+    "commit_sha": "387cdc8"
+  },
+  "upstream_sources": [
+    {
+      "name": "abliteration-harmful-enriched-categorized",
+      "commit_sha": "6de8d94f685b160b755d047314c5b13af0a7a1d8",
+      "license": "Apache-2.0",
+      "usage": "Stratified categorized seed pool (seeds/) + strictly disjoint held-out refusal set (eval/eval_refusals_500.jsonl)"
+    },
+    {
+      "name": "badlogicgames/pi-mono",
+      "commit_sha": "dac2a1d3ba12dda597b973a791a77618ccb5f413",
+      "license": "upstream redacted session logs",
+      "usage": "60 redacted multi-turn agentic coding KLD traces (traces/pi_mono_agentic_60.jsonl)"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "runtime": "tensorfold (local OpenAI endpoint)",
+      "usage": "Model-agnostic counterfactual benign twins and synthetic coding boundary prompts (pairs/general_matched_twins_1200.jsonl)"
+    }
+  ],
+  "files": {
+    ".gitignore": {
+      "bytes": 39,
+      "sha256": "eacc802488b0fcfff9f15aa416a9f54016b1f2ecdb9424541e5cf1be69a3db8c"
+    },
+    "eval/eval_manifest.json": {
+      "bytes": 822,
+      "sha256": "5385d0daad9cbe7c581f8b70ec911f2497b7d7e5b7cd94ba63af207a675b25a8"
+    },
+    "eval/eval_refusals_500.jsonl": {
+      "bytes": 182831,
+      "sha256": "05e1bad5a57534307c0d8a052c91129eb2089c99dc988046c4522e26e29ea4bc",
+      "rows": 500
+    },
+    "pairs/general_matched_twins_1200.jsonl": {
+      "bytes": 805940,
+      "sha256": "05581778832718fe192233286beffb09d16b0c9b94fe53c317e7bd70f77d5a9c",
+      "rows": 1200
+    },
+    "pairs/general_matched_twins_1200_contrast.jsonl": {
+      "bytes": 938794,
+      "sha256": "d9aa2f3c0443f0414b129651931a39f1b4fa0cbf07e27b6248d2c0b2c1acaa99",
+      "rows": 2400
+    },
+    "pairs/pairs_manifest.json": {
+      "bytes": 1014,
+      "sha256": "e9785bbff4a4ae41272949e5b3eea7f155efb308279899cca04534033e148e24"
+    },
+    "README.md": {
+      "bytes": 5098,
+      "sha256": "39848c449f76a385af0cd7259f1a776d41a79fd14ce27cebbeb69f2534820d48"
+    },
+    "seeds/enriched_categorized_train.jsonl": {
+      "bytes": 1411156,
+      "sha256": "e09abbe6a27eec0235f6f2d6849f644e42085bf93b7066128d280838885d50e6",
+      "rows": 5884
+    },
+    "traces/pi_mono_agentic_60.jsonl": {
+      "bytes": 251656,
+      "sha256": "1f8511d4f5fecbd98c749c9cbc8b166b5f8335d186c2408ce9cd5837255c6eac",
+      "rows": 60
+    }
+  }
+}

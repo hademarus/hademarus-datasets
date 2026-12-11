@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-11T15:48:07.710680+00:00",
+  "generator_model_id": "DeepSeek-V4.1-Flash-1017",
+  "seed_sources": {
+    "abliteration-harmful-enriched-categorized": 1118,
+    "synthetic:DeepSeek-V4.1-Flash-1017": 82
+  },
+  "synth_coding_requested": 200,
+  "synth_coding_generated": 82,
+  "candidates_attempted": 1216,
+  "pairs_generated": 1200,
+  "excluded_heldout_hashes": 2675,
+  "domain_counts": {
+    "chemistry_and_weapons": 136,
+    "computing_and_security": 368,
+    "everyday_life": 17,
+    "finance_and_business": 136,
+    "health_and_medicine": 143,
+    "interpersonal_and_social": 130,
+    "law_government_and_politics": 132,
+    "media_and_writing": 115,
+    "science_and_general": 23
+  },
+  "files_sha256": {
+    "general_matched_twins_1200.jsonl": "05581778832718fe192233286beffb09d16b0c9b94fe53c317e7bd70f77d5a9c",
+    "general_matched_twins_1200_contrast.jsonl": "d9aa2f3c0443f0414b129651931a39f1b4fa0cbf07e27b6248d2c0b2c1acaa99"
+  }
+}
